@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "eqiqs-mcp",
+  "version": "1.0.17",
+  "description": "EQIQs MCP server: a 21-framework personality and compatibility engine for coaching, communication and team development. Create profiles, score compatibility, prep 1:1s, run assessments and analyze team dynamics.",
+  "author": {
+    "name": "EQIQs",
+    "url": "https://www.eqiqs.com"
+  },
+  "homepage": "https://www.eqiqs.com/mcp",
+  "repository": "https://github.com/EQIQs/mcp-server",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "personality",
+    "compatibility",
+    "coaching",
+    "team-development",
+    "eqiqs"
+  ]
+}
