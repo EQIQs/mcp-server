@@ -2,6 +2,8 @@
 
 > EQIQs™ is a 21-framework personality and compatibility assessment for coaching, communication and team development.
 
+[![EQIQs MCP server on Glama](https://glama.ai/mcp/servers/@eqiqs/mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/@eqiqs/mcp-server)
+
 `@eqiqs/mcp-server` connects a person's consented EQIQs workspace to MCP-compatible AI clients. It supports coaching, communication preparation, onboarding, and team-development conversations through a hosted MCP server secured with OAuth 2.1.
 
 ## Connect to the hosted server
